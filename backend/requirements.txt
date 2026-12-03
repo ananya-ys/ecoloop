@@ -1,0 +1,20 @@
+# Core API, database, security, data processing, and automated-test dependencies.
+# This set intentionally excludes the heavy image model so backend tests and
+# non-image workflows can install quickly without downloading PyTorch weights.
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+SQLAlchemy==2.0.39
+Alembic==1.15.1
+psycopg[binary]==3.2.6
+pydantic==2.10.6
+pydantic-settings==2.8.1
+email-validator==2.2.0
+python-jose[cryptography]==3.4.0
+bcrypt==4.3.0
+python-multipart==0.0.20
+Pillow==11.1.0
+httpx==0.28.1
+numpy==2.2.3
+pandas==2.2.3
+scikit-learn==1.6.1
+pytest==8.3.5
